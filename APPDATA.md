@@ -1,3 +1,5 @@
+Нажмите `Win + R` и вставьте: <kbd>%APPDATA%\Zed\settings.json</kbd>
+
 | Приложение | Windows | macOS |
 |---|---|---|
 | Zed | `%APPDATA%\Zed\settings.json` | `~/.config/zed/settings.json` |
